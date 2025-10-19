@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Website creation Part 1</title>
+    <style>
+        :root { --muted:#6b6b6b; --bg:#f8f8f9; --nav:#f3f4f6; }
+        body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:#222; background:var(--bg); }
+        /* Navigation */
+        .nav { background:var(--nav); padding:14px 20px; display:flex; gap:18px; box-shadow:0 1px 0 rgba(0,0,0,0.03); }
+        .nav a { color:#333; text-decoration:none; font-weight:600; font-size:14px; }
+        /* Banner */
+        .banner {
+            height:140px;
+            background:linear-gradient(90deg, #6ea8ff 0%, #bfe1ff 100%);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:#fff;
+            font-weight:600;
+            letter-spacing:0.2px;
+        }
+        /* Page content */
+        .container { max-width:900px; margin:28px auto; padding:0 20px; }
+        h1 { font-size:28px; margin:0 0 8px; }
+        h2 { font-size:16px; margin:0 0 12px; color:var(--muted); font-weight:700; }
+        p { margin:0; color:var(--muted); line-height:1.5; }
+        @media(min-width:900px){
+            h1{ font-size:34px; }
+            .banner{ height:180px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Layout</a>
+        <a href="#">Navigation</a>
+        <a href="#">Banner</a>
+    </nav>
+
+    <div class="banner">Banner image / hero area</div>
+
+    <main class="container">
+        <h1>Website creation Part 1</h1>
+        <h2>Final Project</h2>
+        <p>In this project, you will be creating a layout, navigation bar, and banner image of the website.</p>
+    </main>
+</body>
+</html>
